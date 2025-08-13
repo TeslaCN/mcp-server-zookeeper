@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: mcp-server-zookeeper
+  ai:
+    mcp:
+      server:
+        name: zookeeper-mcp-server
+        version: 0.0.1
+        stdio: true
+  main:
+    web-application-type: none
+logging:
+  file:
+    path: /tmp
+    name: mcp-server.log
